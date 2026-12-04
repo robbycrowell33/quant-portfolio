@@ -9,3 +9,12 @@ date,ticker,qty,ref_price,reason,order_id
 2026-11-25,SPY,26,711.5279,rebalance,bf59056d-79bb-4b7f-b33f-4c50b03dfda3
 2026-11-25,TLT,-412,82.415,rebalance,fec5aca0-7808-4d18-902c-170aaab63b3e
 2026-11-25,VNQ,-82,95.76,rebalance,ebb24f7b-ac29-470f-9440-a11660b5f674
+2026-12-04,DBC,-278,29.76,rebalance,672c2a46-1747-4e5c-9a3a-8c39eed05d61
+2026-12-04,IWM,22,275.8,close (flip; reopen next run),b1dff16f-7dab-4a9e-8636-2e6800f0bb29
+2026-12-04,QQQ,-6,654.41,close (flip; reopen next run),af698d1e-d9a3-4d25-bb50-47c9d9930a29
+2026-12-04,SPY,-11,728.08,rebalance,e3a5d9c0-c64a-41f7-a22e-439f4db3cf82
+2026-12-04,TLT,172,80.51,rebalance,305e7bad-13c9-426b-9a66-5d11047cf248
+2026-12-04,VNQ,82,96.64,close (flip; reopen next run),66d2a41e-cbef-447f-8b95-55be430b529e
+2026-12-04,EEM,-48,59.13,rebalance,7d152141-0f60-4955-af6a-8e55edaeadb1
+2026-12-04,EFA,57,101.56,rebalance,6a0dfbd5-de74-47af-9e3c-66b7cef8c090
+2026-12-04,GLD,-31,346.91,rebalance,3dc74b47-c661-4ef6-8f00-7a05ecc1082e
