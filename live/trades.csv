@@ -21,3 +21,5 @@ date,ticker,qty,ref_price,reason,order_id
 2026-12-07,IWM,40,271.44,rebalance,739db43a-e242-4547-97f9-443539cb4c94
 2026-12-07,QQQ,-10,644.16,rebalance,2b86a016-b4a4-4a23-a5b7-a59bb199c1ea
 2026-12-07,VNQ,395,96.25,rebalance,b93abd85-5a80-430a-acb5-7e7638d31631
+2026-12-14,IEF,-94,92.03,rebalance,f1a672c5-90a0-4b24-93dc-1f6fb403fba1
+2026-12-14,IWM,40,260.92,rebalance,ea50dab1-a974-4b55-83c0-9f7a35435618
